@@ -62,7 +62,7 @@ Without explaining every line of the above manifest, let’s highlight and expla
 - `image`: the image used by the development container.
 - `command`: the start command of the development container.
 
-> You can get more details about the Okteto manifest at our [documentation site](https://okteto.com/docs/reference/manifest/index.html).
+> You can get more details about the Okteto manifest at our [documentation site](https://www.okteto.com/docs/reference/okteto-manifest/).
 
 All that's left is for you to run `okteto up` for okteto to deploy your development environment. And in this case, it won't just be in Kubernetes, but it will also be running in the same nodes that your application uses, the ones with the `big-worker-node=true` and `gpu=nvidia` labels.
 
